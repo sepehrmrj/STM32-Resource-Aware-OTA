@@ -10,7 +10,6 @@ timestamp,method,run,output_bytes,transfer_bytes,ratio,elapsed_s,success,http_st
 2026-11-07T20:28:21.811715+00:00,COMPRESSED,3,10724,8065,0.752051,8.252933,True,200,success,8065,10,0,8249,95,8100069,8136019,934,2039,2123,89,18792,8,4304,0,512,,MEASURED upload attempt
 2026-11-07T20:28:31.529091+00:00,COMPRESSED,4,10724,8065,0.752051,8.276533,True,200,success,8065,10,0,8249,95,8057727,8093931,936,2021,2107,93,18792,8,4304,0,512,,MEASURED upload attempt
 2026-11-07T20:28:43.098434+00:00,COMPRESSED,5,10724,8065,0.752051,9.663228,True,200,success,8065,10,1,9162,95,9512628,9548663,2451,2033,2118,90,18792,8,4304,0,512,,MEASURED upload attempt
-2026-11-07T20:29:00.847876+00:00,BSDIFF,1,10724,10744,1.001865,4.261328,False,500,,,,,,,,,,,,,,,,,,Firmware transfer failed,MEASURED failed attempt (not completed OTA)
 2026-11-07T22:20:31.848726+00:00,FULL,1,10724,10724,1.0,8.636311,True,200,success,10724,13,0,10956,110,8445090,8480866,1246,2016,2090,102,21448,8,4304,0,200,,MEASURED upload attempt
 2026-11-07T22:20:45.257047+00:00,FULL,2,10724,10724,1.0,8.399533,True,200,success,10724,13,0,10956,110,8256928,8293470,1244,2025,2102,99,21448,8,4304,0,200,,MEASURED upload attempt
 2026-11-07T22:21:14.642031+00:00,COMPRESSED,1,10724,8065,0.752051,8.204918,True,200,success,8065,10,0,8249,95,8023060,8058457,932,2020,2103,90,18792,8,4304,0,512,,MEASURED upload attempt
@@ -24,13 +23,7 @@ timestamp,method,run,output_bytes,transfer_bytes,ratio,elapsed_s,success,http_st
 2026-11-10T00:33:51.705597+00:00,COMPRESSED,1,10724,8065,0.752051,8.138674,True,200,success,8065,10,0,8249,95,7876455,7911843,931,2008,2089,90,18792,8,4316,0,1088,,MEASURED upload attempt
 2026-11-10T00:36:00.235493+00:00,XDELTA,1,10724,2290,0.21354,11.260419,True,200,success,2290,5,0,2394,70,11052415,11087788,278,3028,3040,112,23740,9,4316,0,1088,,MEASURED upload attempt
 2026-11-10T04:33:15.645618+00:00,FULL,1,10724,10724,1.0,50.145053,True,200,success,10724,13,2,12496,110,49915233,49952418,4369,2955,3033,103,21448,8,4316,0,1088,,MEASURED upload attempt
-2026-11-10T04:35:45.668201+00:00,FULL,1,10724,10724,1.0,40.169965,False,,,,,,,,,,,,,,,,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,MEASURED failed attempt (not completed OTA)
-2026-11-11T00:37:06.274696+00:00,FULL,1,10724,10724,1.0,21.127041,False,,,,,,,,,,,,,,,,,,,"<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",MEASURED failed attempt (not completed OTA)
-2026-11-11T00:39:17.162616+00:00,FULL,1,10724,10724,1.0,21.14045,False,,,,,,,,,,,,,,,,,,,"<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>",MEASURED failed attempt (not completed OTA)
 2026-11-11T00:41:21.314496+00:00,FULL,1,10724,10724,1.0,10.115871,True,200,success,10724,13,1,11996,110,9834425,9869566,2841,2960,3037,102,21448,8,4316,0,1088,,MEASURED upload attempt
-2026-11-11T00:47:20.075232+00:00,FULL,1,10724,10724,1.0,46.589461,False,,,,,,,,,,,,,,,,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,MEASURED failed attempt (not completed OTA)
-2026-11-11T01:08:58.289587+00:00,FULL,1,10724,10724,1.0,36.035302,False,,,,,,,,,,,,,,,,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,MEASURED failed attempt (not completed OTA)
-2026-11-11T01:25:30.109038+00:00,FULL,1,10724,10724,1.0,26.852558,False,,,,,,,,,,,,,,,,,,,[WinError 10054] An existing connection was forcibly closed by the remote host,MEASURED failed attempt (not completed OTA)
 2026-11-11T01:31:23.254106+00:00,FULL,1,10724,10724,1.0,8.617296,True,200,success,10724,13,0,10956,110,8348613,8383738,1241,2961,3037,103,21448,8,4304,0,484,,MEASURED upload attempt
 2026-11-11T01:32:48.376978+00:00,COMPRESSED,1,10724,8065,0.752051,9.877894,True,200,success,8065,10,1,9289,95,9696740,9732034,2526,3062,3145,90,18792,8,4304,0,588,,MEASURED upload attempt
 2026-11-11T01:35:12.172104+00:00,BSDIFF,1,10724,10744,1.001865,12.190845,True,200,success,10744,13,0,10976,110,12028379,12063558,1241,3950,3959,152,32192,9,4304,0,492,,MEASURED upload attempt
