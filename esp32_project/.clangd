@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: D:\Driver\sepehr\Electronics\Embedded\ESP-32\esp32_project\build
+  Remove: [-m*, -f*]
+  BuiltinHeaders: QueryDriver

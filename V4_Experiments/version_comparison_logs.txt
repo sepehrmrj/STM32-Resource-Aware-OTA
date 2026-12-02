@@ -1,0 +1,2934 @@
+
+=== A / normal / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / normal / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / normal / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / normal / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / slow_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / slow_link / V2 ===
+
+Live probe: 500 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.538        17.13      3073      24500        486   5/5
+COMPRESSED    0.751        23.51      8342      19056        596   5/5
+FULL          0.868        27.74     10712      21424        489   5/5
+BSDIFF        0.982        31.41     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / slow_link / V3 ===
+
+Simulated throughput: 500 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.538        17.13      3073      24500        486   5/5
+COMPRESSED    0.751        23.51      8342      19056        596   5/5
+FULL          0.868        27.74     10712      21424        489   5/5
+BSDIFF        0.982        31.41     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / slow_link / V4 ===
+
+Simulated throughput: 500 B/s
+
+WEIGHTS: elapsed_s=0.193 transfer_bytes=0.662 stm32_flash_program_bytes=0.097 stm32_peak_stack_bytes=0.048
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.408        17.13      3073      24500        486   5/5
+COMPRESSED    0.765        23.51      8342      19056        596   5/5
+FULL          0.935        27.74     10712      21424        489   5/5
+BSDIFF        0.991        31.41     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / medium_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / medium_link / V2 ===
+
+Live probe: 3000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        12.01      3073      24500        486   5/5
+COMPRESSED    0.736         9.60      8342      19056        596   5/5
+FULL          0.807         9.89     10712      21424        489   5/5
+BSDIFF        0.982        13.52     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / medium_link / V3 ===
+
+Simulated throughput: 3000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        12.01      3073      24500        486   5/5
+COMPRESSED    0.736         9.60      8342      19056        596   5/5
+FULL          0.807         9.89     10712      21424        489   5/5
+BSDIFF        0.982        13.52     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / medium_link / V4 ===
+
+Simulated throughput: 3000 B/s
+
+WEIGHTS: elapsed_s=0.279 transfer_bytes=0.512 stm32_flash_program_bytes=0.139 stm32_peak_stack_bytes=0.070
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.557        12.01      3073      24500        486   5/5
+COMPRESSED    0.748         9.60      8342      19056        596   5/5
+FULL          0.865         9.89     10712      21424        489   5/5
+BSDIFF        0.987        13.52     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / fast_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / fast_link / V2 ===
+
+Live probe: 10000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.720        11.30      3073      24500        486   5/5
+COMPRESSED    0.723         7.66      8342      19056        596   5/5
+FULL          0.776         7.39     10712      21424        489   5/5
+BSDIFF        0.972        11.02     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / fast_link / V3 ===
+
+Simulated throughput: 10000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.720        11.30      3073      24500        486   5/5
+COMPRESSED    0.723         7.66      8342      19056        596   5/5
+FULL          0.776         7.39     10712      21424        489   5/5
+BSDIFF        0.972        11.02     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / fast_link / V4 ===
+
+Simulated throughput: 10000 B/s
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.720        11.30      3073      24500        486   5/5
+COMPRESSED    0.723         7.66      8342      19056        596   5/5
+FULL          0.776         7.39     10712      21424        489   5/5
+BSDIFF        0.972        11.02     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / urgent / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / urgent / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / urgent / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / urgent / V4 ===
+
+WEIGHTS: elapsed_s=0.769 transfer_bytes=0.115 stm32_flash_program_bytes=0.077 stm32_peak_stack_bytes=0.038
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.714         8.60      8342      19056        596   5/5
+FULL          0.739         8.60     10712      21424        489   5/5
+XDELTA        0.855        11.64      3073      24500        486   5/5
+BSDIFF        0.993        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / flash_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / flash_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / flash_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / flash_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.222 transfer_bytes=0.167 stm32_flash_program_bytes=0.556 stm32_peak_stack_bytes=0.056
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.671         8.60      8342      19056        596   5/5
+XDELTA        0.728        11.64      3073      24500        486   5/5
+FULL          0.738         8.60     10712      21424        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / stack_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / stack_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / stack_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / stack_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.286 transfer_bytes=0.214 stm32_flash_program_bytes=0.143 stm32_peak_stack_bytes=0.357
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.733        11.64      3073      24500        486   5/5
+FULL          0.803         8.60     10712      21424        489   5/5
+BSDIFF        0.936        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / storage_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / storage_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / storage_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (OTA storage capacity exceeded)
+COMPRESSED: REJECTED (OTA storage capacity exceeded)
+BSDIFF: REJECTED (OTA storage capacity exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / storage_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (OTA storage capacity exceeded)
+COMPRESSED: REJECTED (OTA storage capacity exceeded)
+BSDIFF: REJECTED (OTA storage capacity exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / transfer_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / transfer_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / transfer_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (transfer size limit exceeded)
+COMPRESSED: REJECTED (transfer size limit exceeded)
+BSDIFF: REJECTED (transfer size limit exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / transfer_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (transfer size limit exceeded)
+COMPRESSED: REJECTED (transfer size limit exceeded)
+BSDIFF: REJECTED (transfer size limit exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / combined / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.701        11.64      3073      24500        486   5/5
+COMPRESSED    0.733         8.60      8342      19056        596   5/5
+FULL          0.796         8.60     10712      21424        489   5/5
+BSDIFF        0.982        12.23     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / combined / V2 ===
+
+Live probe: 3000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        12.01      3073      24500        486   5/5
+COMPRESSED    0.736         9.60      8342      19056        596   5/5
+FULL          0.807         9.89     10712      21424        489   5/5
+BSDIFF        0.982        13.52     10732      32156        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== A / combined / V3 ===
+
+Simulated throughput: 3000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        12.01      3073      24500        486   5/5
+COMPRESSED    0.736         9.60      8342      19056        596   5/5
+FULL          0.807         9.89     10712      21424        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / combined / V4 ===
+
+Simulated throughput: 3000 B/s
+
+WEIGHTS: elapsed_s=0.473 transfer_bytes=0.173 stm32_flash_program_bytes=0.236 stm32_peak_stack_bytes=0.118
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.728         9.60      8342      19056        596   5/5
+XDELTA        0.745        12.01      3073      24500        486   5/5
+FULL          0.773         9.89     10712      21424        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\firmware_v3.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== A / impossible / V1 ===
+
+No feasible methods under these constraints
+
+=== A / impossible / V2 ===
+
+No feasible methods under these constraints
+
+=== A / impossible / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (stack limit exceeded)
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: REJECTED (stack limit exceeded)
+XDELTA: REJECTED (stack limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== A / impossible / V4 ===
+
+WEIGHTS: elapsed_s=0.286 transfer_bytes=0.214 stm32_flash_program_bytes=0.143 stm32_peak_stack_bytes=0.357
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (stack limit exceeded)
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: REJECTED (stack limit exceeded)
+XDELTA: REJECTED (stack limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== B / normal / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / normal / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / normal / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / normal / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / slow_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / slow_link / V2 ===
+
+Live probe: 500 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.514        16.61      2809      24548        463   5/6
+COMPRESSED    0.731        23.14      8178      19048        590   5/5
+FULL          0.865        28.04     10868      21736        487   5/5
+BSDIFF        0.983        32.05     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / slow_link / V3 ===
+
+Simulated throughput: 500 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.514        16.61      2809      24548        463   5/6
+COMPRESSED    0.731        23.14      8178      19048        590   5/5
+FULL          0.865        28.04     10868      21736        487   5/5
+BSDIFF        0.983        32.05     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / slow_link / V4 ===
+
+Simulated throughput: 500 B/s
+
+WEIGHTS: elapsed_s=0.193 transfer_bytes=0.662 stm32_flash_program_bytes=0.097 stm32_peak_stack_bytes=0.048
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.381        16.61      2809      24548        463   5/6
+COMPRESSED    0.741        23.14      8178      19048        590   5/5
+FULL          0.934        28.04     10868      21736        487   5/5
+BSDIFF        0.992        32.05     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / medium_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / medium_link / V2 ===
+
+Live probe: 3000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.650        11.93      2809      24548        463   5/6
+COMPRESSED    0.716         9.51      8178      19048        590   5/5
+FULL          0.801         9.93     10868      21736        487   5/5
+BSDIFF        0.983        13.90     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / medium_link / V3 ===
+
+Simulated throughput: 3000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.650        11.93      2809      24548        463   5/6
+COMPRESSED    0.716         9.51      8178      19048        590   5/5
+FULL          0.801         9.93     10868      21736        487   5/5
+BSDIFF        0.983        13.90     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / medium_link / V4 ===
+
+Simulated throughput: 3000 B/s
+
+WEIGHTS: elapsed_s=0.279 transfer_bytes=0.512 stm32_flash_program_bytes=0.139 stm32_peak_stack_bytes=0.070
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.531        11.93      2809      24548        463   5/6
+COMPRESSED    0.727         9.51      8178      19048        590   5/5
+FULL          0.861         9.93     10868      21736        487   5/5
+BSDIFF        0.988        13.90     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / fast_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / fast_link / V2 ===
+
+Live probe: 10000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.704        11.28      2809      24548        463   5/6
+COMPRESSED    0.710         7.61      8178      19048        590   5/5
+FULL          0.776         7.39     10868      21736        487   5/5
+BSDIFF        0.983        11.36     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / fast_link / V3 ===
+
+Simulated throughput: 10000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.704        11.28      2809      24548        463   5/6
+COMPRESSED    0.710         7.61      8178      19048        590   5/5
+FULL          0.776         7.39     10868      21736        487   5/5
+BSDIFF        0.983        11.36     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / fast_link / V4 ===
+
+Simulated throughput: 10000 B/s
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.704        11.28      2809      24548        463   5/6
+COMPRESSED    0.710         7.61      8178      19048        590   5/5
+FULL          0.776         7.39     10868      21736        487   5/5
+BSDIFF        0.983        11.36     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / urgent / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / urgent / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / urgent / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / urgent / V4 ===
+
+WEIGHTS: elapsed_s=0.769 transfer_bytes=0.115 stm32_flash_program_bytes=0.077 stm32_peak_stack_bytes=0.038
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.691         8.53      8178      19048        590   5/5
+FULL          0.725         8.62     10868      21736        487   5/5
+XDELTA        0.826        11.59      2809      24548        463   5/6
+BSDIFF        0.993        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / flash_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / flash_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / flash_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / flash_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.222 transfer_bytes=0.167 stm32_flash_program_bytes=0.556 stm32_peak_stack_bytes=0.056
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.656         8.53      8178      19048        590   5/5
+XDELTA        0.709        11.59      2809      24548        463   5/6
+FULL          0.735         8.62     10868      21736        487   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / stack_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / stack_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / stack_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / stack_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.286 transfer_bytes=0.214 stm32_flash_program_bytes=0.143 stm32_peak_stack_bytes=0.357
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.707        11.59      2809      24548        463   5/6
+FULL          0.800         8.62     10868      21736        487   5/5
+BSDIFF        0.938        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / storage_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / storage_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / storage_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (OTA storage capacity exceeded)
+COMPRESSED: REJECTED (OTA storage capacity exceeded)
+BSDIFF: REJECTED (OTA storage capacity exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / storage_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (OTA storage capacity exceeded)
+COMPRESSED: REJECTED (OTA storage capacity exceeded)
+BSDIFF: REJECTED (OTA storage capacity exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / transfer_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / transfer_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / transfer_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (transfer size limit exceeded)
+COMPRESSED: REJECTED (transfer size limit exceeded)
+BSDIFF: REJECTED (transfer size limit exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / transfer_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (transfer size limit exceeded)
+COMPRESSED: REJECTED (transfer size limit exceeded)
+BSDIFF: REJECTED (transfer size limit exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / combined / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.675        11.59      2809      24548        463   5/6
+COMPRESSED    0.713         8.53      8178      19048        590   5/5
+FULL          0.789         8.62     10868      21736        487   5/5
+BSDIFF        0.983        12.59     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / combined / V2 ===
+
+Live probe: 3000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.650        11.93      2809      24548        463   5/6
+COMPRESSED    0.716         9.51      8178      19048        590   5/5
+FULL          0.801         9.93     10868      21736        487   5/5
+BSDIFF        0.983        13.90     10888      32624        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== B / combined / V3 ===
+
+Simulated throughput: 3000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.650        11.93      2809      24548        463   5/6
+COMPRESSED    0.716         9.51      8178      19048        590   5/5
+FULL          0.801         9.93     10868      21736        487   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / combined / V4 ===
+
+Simulated throughput: 3000 B/s
+
+WEIGHTS: elapsed_s=0.473 transfer_bytes=0.174 stm32_flash_program_bytes=0.237 stm32_peak_stack_bytes=0.117
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.709         9.51      8178      19048        590   5/5
+XDELTA        0.721        11.93      2809      24548        463   5/6
+FULL          0.765         9.93     10868      21736        487   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_B.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== B / impossible / V1 ===
+
+No feasible methods under these constraints
+
+=== B / impossible / V2 ===
+
+No feasible methods under these constraints
+
+=== B / impossible / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (stack limit exceeded)
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: REJECTED (stack limit exceeded)
+XDELTA: REJECTED (stack limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== B / impossible / V4 ===
+
+WEIGHTS: elapsed_s=0.286 transfer_bytes=0.214 stm32_flash_program_bytes=0.143 stm32_peak_stack_bytes=0.357
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (stack limit exceeded)
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: REJECTED (stack limit exceeded)
+XDELTA: REJECTED (stack limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== C / normal / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / normal / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / normal / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / normal / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / slow_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / slow_link / V2 ===
+
+Live probe: 500 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.526        17.28      3329      26228        473   5/5
+COMPRESSED    0.727        23.75      8644      20092        594   5/5
+FULL          0.863        29.12     11448      22896        490   5/5
+BSDIFF        0.982        33.47     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / slow_link / V3 ===
+
+Simulated throughput: 500 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.526        17.28      3329      26228        473   5/5
+COMPRESSED    0.727        23.75      8644      20092        594   5/5
+FULL          0.863        29.12     11448      22896        490   5/5
+BSDIFF        0.982        33.47     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / slow_link / V4 ===
+
+Simulated throughput: 500 B/s
+
+WEIGHTS: elapsed_s=0.193 transfer_bytes=0.662 stm32_flash_program_bytes=0.097 stm32_peak_stack_bytes=0.048
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.404        17.28      3329      26228        473   5/5
+COMPRESSED    0.741        23.75      8644      20092        594   5/5
+FULL          0.933        29.12     11448      22896        490   5/5
+BSDIFF        0.991        33.47     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / medium_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / medium_link / V2 ===
+
+Live probe: 3000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.646        11.73      3329      26228        473   5/5
+COMPRESSED    0.703         9.34      8644      20092        594   5/5
+FULL          0.795        10.04     11448      22896        490   5/5
+BSDIFF        0.982        14.35     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / medium_link / V3 ===
+
+Simulated throughput: 3000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.646        11.73      3329      26228        473   5/5
+COMPRESSED    0.703         9.34      8644      20092        594   5/5
+FULL          0.795        10.04     11448      22896        490   5/5
+BSDIFF        0.982        14.35     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / medium_link / V4 ===
+
+Simulated throughput: 3000 B/s
+
+WEIGHTS: elapsed_s=0.279 transfer_bytes=0.512 stm32_flash_program_bytes=0.139 stm32_peak_stack_bytes=0.070
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.538        11.73      3329      26228        473   5/5
+COMPRESSED    0.719         9.34      8644      20092        594   5/5
+FULL          0.856        10.04     11448      22896        490   5/5
+BSDIFF        0.988        14.35     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / fast_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / fast_link / V2 ===
+
+Live probe: 10000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.694         7.32      8644      20092        594   5/5
+XDELTA        0.694        10.95      3329      26228        473   5/5
+FULL          0.768         7.37     11448      22896        490   5/5
+BSDIFF        0.982        11.68     11468      34364        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / fast_link / V3 ===
+
+Simulated throughput: 10000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.694         7.32      8644      20092        594   5/5
+XDELTA        0.694        10.95      3329      26228        473   5/5
+FULL          0.768         7.37     11448      22896        490   5/5
+BSDIFF        0.982        11.68     11468      34364        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / fast_link / V4 ===
+
+Simulated throughput: 10000 B/s
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.694         7.32      8644      20092        594   5/5
+XDELTA        0.694        10.95      3329      26228        473   5/5
+FULL          0.768         7.37     11448      22896        490   5/5
+BSDIFF        0.982        11.68     11468      34364        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / urgent / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / urgent / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / urgent / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / urgent / V4 ===
+
+WEIGHTS: elapsed_s=0.769 transfer_bytes=0.115 stm32_flash_program_bytes=0.077 stm32_peak_stack_bytes=0.038
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.662         8.30      8644      20092        594   5/5
+FULL          0.712         8.66     11448      22896        490   5/5
+XDELTA        0.795        11.33      3329      26228        473   5/5
+BSDIFF        0.993        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / flash_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / flash_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / flash_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: REJECTED (flash write budget exceeded)
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / flash_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.222 transfer_bytes=0.167 stm32_flash_program_bytes=0.556 stm32_peak_stack_bytes=0.056
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: REJECTED (flash write budget exceeded)
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.648         8.30      8644      20092        594   5/5
+FULL          0.731         8.66     11448      22896        490   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / stack_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / stack_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / stack_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / stack_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.286 transfer_bytes=0.214 stm32_flash_program_bytes=0.143 stm32_peak_stack_bytes=0.357
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.705        11.33      3329      26228        473   5/5
+FULL          0.794         8.66     11448      22896        490   5/5
+BSDIFF        0.937        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / storage_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / storage_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / storage_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (OTA storage capacity exceeded)
+COMPRESSED: REJECTED (OTA storage capacity exceeded)
+BSDIFF: REJECTED (OTA storage capacity exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / storage_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (OTA storage capacity exceeded)
+COMPRESSED: REJECTED (OTA storage capacity exceeded)
+BSDIFF: REJECTED (OTA storage capacity exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / transfer_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / transfer_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / transfer_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (transfer size limit exceeded)
+COMPRESSED: REJECTED (transfer size limit exceeded)
+BSDIFF: REJECTED (transfer size limit exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / transfer_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (transfer size limit exceeded)
+COMPRESSED: REJECTED (transfer size limit exceeded)
+BSDIFF: REJECTED (transfer size limit exceeded)
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / combined / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.669        11.33      3329      26228        473   5/5
+COMPRESSED    0.699         8.30      8644      20092        594   5/5
+FULL          0.782         8.66     11448      22896        490   5/5
+BSDIFF        0.982        12.97     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / combined / V2 ===
+
+Live probe: 3000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.646        11.73      3329      26228        473   5/5
+COMPRESSED    0.703         9.34      8644      20092        594   5/5
+FULL          0.795        10.04     11448      22896        490   5/5
+BSDIFF        0.982        14.35     11468      34364        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== C / combined / V3 ===
+
+Simulated throughput: 3000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: REJECTED (flash write budget exceeded)
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.703         9.34      8644      20092        594   5/5
+FULL          0.795        10.04     11448      22896        490   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / combined / V4 ===
+
+Simulated throughput: 3000 B/s
+
+WEIGHTS: elapsed_s=0.473 transfer_bytes=0.174 stm32_flash_program_bytes=0.236 stm32_peak_stack_bytes=0.117
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: REJECTED (flash write budget exceeded)
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.694         9.34      8644      20092        594   5/5
+FULL          0.758        10.04     11448      22896        490   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_C.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== C / impossible / V1 ===
+
+No feasible methods under these constraints
+
+=== C / impossible / V2 ===
+
+No feasible methods under these constraints
+
+=== C / impossible / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (stack limit exceeded)
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: REJECTED (stack limit exceeded)
+XDELTA: REJECTED (stack limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== C / impossible / V4 ===
+
+WEIGHTS: elapsed_s=0.286 transfer_bytes=0.214 stm32_flash_program_bytes=0.143 stm32_peak_stack_bytes=0.357
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (stack limit exceeded)
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: REJECTED (stack limit exceeded)
+XDELTA: REJECTED (stack limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== D / normal / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / normal / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / normal / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / normal / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / slow_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / slow_link / V2 ===
+
+Live probe: 500 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.602        22.01      5778      33468        481   5/6
+COMPRESSED    0.626        22.94      8126      21972        591   5/5
+FULL          0.881        34.32     13844      27688        489   5/5
+BSDIFF        0.983        37.58     13864      41552        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / slow_link / V3 ===
+
+Simulated throughput: 500 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.602        22.01      5778      33468        481   5/6
+COMPRESSED    0.626        22.94      8126      21972        591   5/5
+FULL          0.881        34.32     13844      27688        489   5/5
+BSDIFF        0.983        37.58     13864      41552        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / slow_link / V4 ===
+
+Simulated throughput: 500 B/s
+
+WEIGHTS: elapsed_s=0.193 transfer_bytes=0.662 stm32_flash_program_bytes=0.097 stm32_peak_stack_bytes=0.048
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.506        22.01      5778      33468        481   5/6
+COMPRESSED    0.605        22.94      8126      21972        591   5/5
+FULL          0.942        34.32     13844      27688        489   5/5
+BSDIFF        0.992        37.58     13864      41552        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / medium_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / medium_link / V2 ===
+
+Live probe: 3000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.641         9.39      8126      21972        591   5/5
+XDELTA        0.710        12.38      5778      33468        481   5/6
+FULL          0.826        11.24     13844      27688        489   5/5
+BSDIFF        0.983        14.47     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / medium_link / V3 ===
+
+Simulated throughput: 3000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.641         9.39      8126      21972        591   5/5
+XDELTA        0.710        12.38      5778      33468        481   5/6
+FULL          0.826        11.24     13844      27688        489   5/5
+BSDIFF        0.983        14.47     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / medium_link / V4 ===
+
+Simulated throughput: 3000 B/s
+
+WEIGHTS: elapsed_s=0.279 transfer_bytes=0.512 stm32_flash_program_bytes=0.139 stm32_peak_stack_bytes=0.070
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.621        12.38      5778      33468        481   5/6
+COMPRESSED    0.625         9.39      8126      21972        591   5/5
+FULL          0.878        11.24     13844      27688        489   5/5
+BSDIFF        0.988        14.47     13864      41552        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / fast_link / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / fast_link / V2 ===
+
+Live probe: 10000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.649         7.50      8126      21972        591   5/5
+XDELTA        0.760        11.03      5778      33468        481   5/6
+FULL          0.801         8.01     13844      27688        489   5/5
+BSDIFF        0.983        11.24     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / fast_link / V3 ===
+
+Simulated throughput: 10000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.649         7.50      8126      21972        591   5/5
+XDELTA        0.760        11.03      5778      33468        481   5/6
+FULL          0.801         8.01     13844      27688        489   5/5
+BSDIFF        0.983        11.24     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / fast_link / V4 ===
+
+Simulated throughput: 10000 B/s
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.649         7.50      8126      21972        591   5/5
+XDELTA        0.760        11.03      5778      33468        481   5/6
+FULL          0.801         8.01     13844      27688        489   5/5
+BSDIFF        0.983        11.24     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / urgent / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / urgent / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / urgent / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / urgent / V4 ===
+
+WEIGHTS: elapsed_s=0.769 transfer_bytes=0.115 stm32_flash_program_bytes=0.077 stm32_peak_stack_bytes=0.038
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: ALLOWED
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.652         8.42      8126      21972        591   5/5
+FULL          0.774         9.58     13844      27688        489   5/5
+XDELTA        0.843        11.68      5778      33468        481   5/6
+BSDIFF        0.993        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / flash_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / flash_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / flash_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (flash write budget exceeded)
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: REJECTED (flash write budget exceeded)
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / flash_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.222 transfer_bytes=0.167 stm32_flash_program_bytes=0.556 stm32_peak_stack_bytes=0.056
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (flash write budget exceeded)
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: REJECTED (flash write budget exceeded)
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.593         8.42      8126      21972        591   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / stack_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / stack_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / stack_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / stack_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.286 transfer_bytes=0.214 stm32_flash_program_bytes=0.143 stm32_peak_stack_bytes=0.357
+
+HARDWARE CONSTRAINT CHECK
+FULL: ALLOWED
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: ALLOWED
+XDELTA: ALLOWED
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+XDELTA        0.756        11.68      5778      33468        481   5/6
+FULL          0.818         9.58     13844      27688        489   5/5
+BSDIFF        0.938        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: XDELTA
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method XDELTA --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / storage_budget / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / storage_budget / V2 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / storage_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (OTA storage capacity exceeded)
+COMPRESSED: REJECTED (OTA storage capacity exceeded)
+BSDIFF: REJECTED (OTA storage capacity exceeded)
+XDELTA: REJECTED (OTA storage capacity exceeded)
+
+No feasible OTA methods under these constraints
+
+=== D / storage_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (OTA storage capacity exceeded)
+COMPRESSED: REJECTED (OTA storage capacity exceeded)
+BSDIFF: REJECTED (OTA storage capacity exceeded)
+XDELTA: REJECTED (OTA storage capacity exceeded)
+
+No feasible OTA methods under these constraints
+
+=== D / transfer_budget / V1 ===
+
+No feasible methods under these constraints
+
+=== D / transfer_budget / V2 ===
+
+No feasible methods under these constraints
+
+=== D / transfer_budget / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (transfer size limit exceeded)
+COMPRESSED: REJECTED (transfer size limit exceeded)
+BSDIFF: REJECTED (transfer size limit exceeded)
+XDELTA: REJECTED (transfer size limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== D / transfer_budget / V4 ===
+
+WEIGHTS: elapsed_s=0.400 transfer_bytes=0.300 stm32_flash_program_bytes=0.200 stm32_peak_stack_bytes=0.100
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (transfer size limit exceeded)
+COMPRESSED: REJECTED (transfer size limit exceeded)
+BSDIFF: REJECTED (transfer size limit exceeded)
+XDELTA: REJECTED (transfer size limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== D / combined / V1 ===
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.645         8.42      8126      21972        591   5/5
+XDELTA        0.732        11.68      5778      33468        481   5/6
+FULL          0.815         9.58     13844      27688        489   5/5
+BSDIFF        0.983        12.80     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / combined / V2 ===
+
+Live probe: 3000 B/s, 100% success, 0 retries
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.641         9.39      8126      21972        591   5/5
+XDELTA        0.710        12.38      5778      33468        481   5/6
+FULL          0.826        11.24     13844      27688        489   5/5
+BSDIFF        0.983        14.47     13864      41552        489   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+
+
+=== D / combined / V3 ===
+
+Simulated throughput: 3000 B/s
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (flash write budget exceeded)
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: REJECTED (flash write budget exceeded)
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.641         9.39      8126      21972        591   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / combined / V4 ===
+
+Simulated throughput: 3000 B/s
+
+WEIGHTS: elapsed_s=0.473 transfer_bytes=0.174 stm32_flash_program_bytes=0.237 stm32_peak_stack_bytes=0.117
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (flash write budget exceeded)
+COMPRESSED: ALLOWED
+BSDIFF: REJECTED (flash write budget exceeded)
+XDELTA: REJECTED (flash write budget exceeded)
+
+OTA DECISION RESULTS
+METHOD        SCORE   TIME_EST(s)   BYTES   FLASH(B)   STACK(B)   MEASURED/TOTAL
+COMPRESSED    0.651         9.39      8126      21972        591   5/5
+
+SELECTED METHOD: COMPRESSED
+Run: python ota_benchmark_integrated.py --old "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\base.bin" --new "C:\Users\USER\Desktop\OTA_Benchmark\V4_Experiments\scenario_D.bin" --method COMPRESSED --runs 1 --send
+NOTE: Reliability is not scored; probe success is link-wide, not method-specific.
+NOTE: Storage filtering uses artifact transfer size only; reconstruction space is not included.
+
+
+=== D / impossible / V1 ===
+
+No feasible methods under these constraints
+
+=== D / impossible / V2 ===
+
+No feasible methods under these constraints
+
+=== D / impossible / V3 ===
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (stack limit exceeded)
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: REJECTED (stack limit exceeded)
+XDELTA: REJECTED (stack limit exceeded)
+
+No feasible OTA methods under these constraints
+
+=== D / impossible / V4 ===
+
+WEIGHTS: elapsed_s=0.286 transfer_bytes=0.214 stm32_flash_program_bytes=0.143 stm32_peak_stack_bytes=0.357
+
+HARDWARE CONSTRAINT CHECK
+FULL: REJECTED (stack limit exceeded)
+COMPRESSED: REJECTED (stack limit exceeded)
+BSDIFF: REJECTED (stack limit exceeded)
+XDELTA: REJECTED (stack limit exceeded)
+
+No feasible OTA methods under these constraints

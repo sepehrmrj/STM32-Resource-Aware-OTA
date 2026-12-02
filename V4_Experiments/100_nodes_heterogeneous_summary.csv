@@ -1,0 +1,3 @@
+version,nodes,selected_nodes,correct_rejections,constraint_violations,deadlines_met,deadlines_evaluated,average_predicted_time_s,total_transfer_bytes,method_counts
+V3,100,65,35,0,41,65,11.533,270680.0,"{'XDELTA': 51, 'COMPRESSED': 14, 'NONE': 35}"
+V4,100,65,35,0,46,65,11.242,310976.0,"{'XDELTA': 44, 'COMPRESSED': 21, 'NONE': 35}"
