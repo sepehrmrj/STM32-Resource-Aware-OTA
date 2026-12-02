@@ -51,8 +51,8 @@ def probe(url, runs, timeout):
 def main():
     p = argparse.ArgumentParser(description='Resource-aware OTA method selector')
     p.add_argument('--csv', type=Path, default=Path('ota_four_methods_results_.csv'))
-    p.add_argument('--old', default='firmware_red.bin')
-    p.add_argument('--new', default='ota_prj.bin')
+    p.add_argument('--old', default='OTA_Artifacts/firmware_red.bin')
+    p.add_argument('--new', default='OTA_Artifacts/ota_prj.bin')
     p.add_argument('--probe-url', default='http://192.168.4.1/probe')
     p.add_argument('--probe-runs', type=int, default=10)
     p.add_argument('--probe-timeout', type=float, default=15)
@@ -134,7 +134,7 @@ def main():
               f'{vals["stm32_flash_program_bytes"]:8.0f}   {vals["stm32_peak_stack_bytes"]:8.0f}   {measured}/{total}')
     winner = min(scores, key=scores.get)
     print(f'\nSELECTED METHOD: {winner}')
-    print(f'Run: python ota_benchmark.py --old "{args.old}" --new "{args.new}" --method {winner} --runs 1 --send')
+    print(f'Run: python Benchmarking/ota_benchmark.py --old "{args.old}" --new "{args.new}" --method {winner} --runs 1 --send')
     if link and args.reference_goodput is None:
         print('NOTE: TIME_EST uses max(historical total, current stop-and-wait transfer proxy).')
         print('It is not a calibrated prediction of total OTA time.')

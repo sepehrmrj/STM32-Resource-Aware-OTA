@@ -67,7 +67,7 @@ def main():
     parser.add_argument("--send", action="store_true", help="Actually send firmware; default is dry run")
     parser.add_argument("--url", default="http://192.168.4.1/upload")
     parser.add_argument("--timeout", type=float, default=120)
-    parser.add_argument("--csv", type=Path, default=Path("ota_four_methods_results_new.csv"))
+    parser.add_argument("--csv", type=Path, default=Path("Experimental_Data/ota_four_methods_results_new.csv"))
     args = parser.parse_args()
     if args.runs < 1 or args.timeout <= 0:
         parser.error("--runs and --timeout must be positive")

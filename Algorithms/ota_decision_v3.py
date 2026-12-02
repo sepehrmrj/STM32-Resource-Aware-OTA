@@ -84,8 +84,8 @@ def main():
     p.add_argument(
         "--csv", type=Path, default=Path("ota_four_methods_results_.csv")
     )
-    p.add_argument("--old", default="firmware_red.bin")
-    p.add_argument("--new", default="ota_prj.bin")
+    p.add_argument("--old", default="OTA_Artifacts/firmware_red.bin")
+    p.add_argument("--new", default="OTA_Artifacts/ota_prj.bin")
 
     p.add_argument("--probe-url", default="http://192.168.4.1/probe")
     p.add_argument("--probe-runs", type=int, default=10)
@@ -330,7 +330,7 @@ def main():
     print(f"\nSELECTED METHOD: {winner}")
 
     print(
-        f'Run: python ota_benchmark.py '
+        f'Run: python Benchmarking/ota_benchmark.py '
         f'--old "{args.old}" '
         f'--new "{args.new}" '
         f'--method {winner} --runs 1 --send'

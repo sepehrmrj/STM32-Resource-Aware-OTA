@@ -1,9 +1,7 @@
 __pycache__/
 *.pyc
 .env
-
-Bootloader/Debug/
-esp32_project/build/
-
-ota_prj/Debug/
-esp32_project/sdkconfig.old
+Firmware/STM32_Bootloader/Debug/
+Firmware/STM32_Application/Debug/
+Firmware/ESP32_Gateway/build/
+Firmware/ESP32_Gateway/sdkconfig.old

@@ -19,11 +19,11 @@ FIELDS = (
 )
 
 REFERENCE_BPS = 4700.0
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def load_benchmarks(scenario):
-    path = ROOT / "V4_Experiments" / f"scenario_{scenario}_results.csv"
+    path = ROOT / "Experimental_Data" / "V4_Experiments" / f"scenario_{scenario}_results.csv"
 
     with path.open(newline="", encoding="utf-8-sig") as file:
         rows = list(csv.DictReader(file))
@@ -120,10 +120,10 @@ def select_method(version, node):
         else "ota_decision_v4.py"
     )
 
-    script = ROOT / script_name
+    script = ROOT / "Algorithms" / script_name
 
     benchmark = (
-        ROOT / "V4_Experiments"
+        ROOT / "Experimental_Data" / "V4_Experiments"
         / f"scenario_{node['scenario']}_results.csv"
     )
 
@@ -346,7 +346,7 @@ def main():
 
             results.append(result)
 
-    output_folder = ROOT / "V4_Experiments"
+    output_folder = ROOT / "Experimental_Data" / "V4_Experiments"
     output_folder.mkdir(exist_ok=True)
 
     label = (

@@ -84,7 +84,7 @@ def main():
     p.add_argument(
         "--csv",
         type=Path,
-        default=Path("ota_four_methods_results_new.csv"),
+        default=Path("Experimental_Data/ota_four_methods_results_new.csv"),
     )
 
     p.add_argument(
@@ -93,8 +93,8 @@ def main():
         help="Average the latest five successful runs per method",
     )
 
-    p.add_argument("--old", default="firmware_red.bin")
-    p.add_argument("--new", default="ota_prj.bin")
+    p.add_argument("--old", default="OTA_Artifacts/firmware_red.bin")
+    p.add_argument("--new", default="OTA_Artifacts/ota_prj.bin")
 
     # Network configuration
     p.add_argument("--probe-url", default="http://192.168.4.1/probe")
@@ -131,7 +131,11 @@ def main():
         help="Update urgency from 0 to 1",
     )
 
+    p.add_argument("--alpha", type=float, default=4.0)
     args = p.parse_args()
+
+    if not math.isfinite(args.alpha) or args.alpha < 0:
+        p.error("--alpha must be finite and nonnegative")
 
     # Validate arguments
     if not 0 <= args.urgency <= 1:
@@ -327,17 +331,17 @@ def main():
 
         # Increase time weight with urgency
         weights["elapsed_s"] *= (
-            1 + 4 * args.urgency
+            1 + args.alpha * args.urgency
         )
 
         # Increase transmission weight on slow networks
         weights["transfer_bytes"] *= (
-            1 + 4 * network_pressure
+            1 + args.alpha * network_pressure
         )
 
         # Increase Flash weight under limited write budget
         weights["stm32_flash_program_bytes"] *= (
-            1 + 4 * pressure(
+            1 + args.alpha * pressure(
                 peak_flash,
                 args.max_flash_write,
             )
@@ -345,7 +349,7 @@ def main():
 
         # Increase stack weight under memory pressure
         weights["stm32_peak_stack_bytes"] *= (
-            1 + 4 * pressure(
+            1 + args.alpha * pressure(
                 peak_stack,
                 args.max_stack,
             )
@@ -525,7 +529,7 @@ def main():
     print(f"\nSELECTED METHOD: {winner}")
 
     print(
-        f'Run: python ota_benchmark_integrated.py '
+        f'Run: python Benchmarking/ota_benchmark_integrated.py '
         f'--old "{args.old}" '
         f'--new "{args.new}" '
         f'--method {winner} --runs 1 --send'

@@ -9,8 +9,8 @@ from simulate_100_nodes import (
     select_method,
 )
 
-ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "V4_Experiments"
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "Experimental_Data" / "V4_Experiments"
 OUT.mkdir(exist_ok=True)
 
 # Assumed shared gateway bandwidth

@@ -187,16 +187,16 @@ def main():
     p.add_argument(
         "--root",
         type=Path,
-        default=Path(__file__).resolve().parent
+        default=Path(__file__).resolve().parent.parent
     )
 
     args = p.parse_args()
 
     root = args.root.resolve()
 
-    folder = root / "V4_Experiments"
+    folder = root / "Experimental_Data" / "V4_Experiments"
 
-    script = root / "ota_decision_v4_alpha.py"
+    script = root / "Algorithms" / "ota_decision_v4_alpha.py"
 
     if not script.is_file():
 

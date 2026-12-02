@@ -2,7 +2,7 @@ import zlib
 
 APP_SIZE = 896 * 1024
 
-old_firmware = open("firmware_red.bin", "rb").read()
+old_firmware = open("OTA_Artifacts/firmware_red.bin", "rb").read()
 
 base_crc = zlib.crc32(
     old_firmware.ljust(APP_SIZE, b'\xFF')

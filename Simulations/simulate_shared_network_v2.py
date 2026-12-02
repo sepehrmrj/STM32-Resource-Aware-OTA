@@ -9,8 +9,8 @@ from simulate_100_nodes import (
     select_method,
 )
 
-ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT / "V4_Experiments"
+ROOT = Path(__file__).resolve().parent.parent
+OUTPUT = ROOT / "Experimental_Data" / "V4_Experiments"
 OUTPUT.mkdir(exist_ok=True)
 
 REFERENCE_BPS = 4700.0

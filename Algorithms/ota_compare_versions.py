@@ -289,17 +289,17 @@ def main():
     parser.add_argument(
         "--root",
         type=Path,
-        default=Path(__file__).resolve().parent
+        default=Path(__file__).resolve().parent.parent
     )
 
     args = parser.parse_args()
 
     root = args.root.resolve()
 
-    folder = root / "V4_Experiments"
+    folder = root / "Experimental_Data" / "V4_Experiments"
 
     scripts = {
-        version: root / name
+        version: root / "Algorithms" / name
         for version, name in SCRIPTS.items()
     }
 

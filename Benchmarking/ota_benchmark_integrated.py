@@ -125,7 +125,7 @@ def main():
     parser.add_argument("--timeout", type=float, default=120)
     parser.add_argument(
         "--csv", type=Path,
-        default=Path("ota_four_methods_results_new.csv")
+        default=Path("Experimental_Data/ota_four_methods_results_new.csv")
     )
 
     args = parser.parse_args()
